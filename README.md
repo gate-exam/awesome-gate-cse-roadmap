@@ -165,6 +165,10 @@ Tools on [GateAI](https://trygateai.com) for serious GATE CSE aspirants:
 2. **[Free 20-minute GATE CS diagnostic](https://trygateai.com/)** — pinpoint subject blind spots and marks left on the table. How it works: [trygateai.com/how-it-works](https://trygateai.com/how-it-works).
 3. **[Interactive GATE CSE study path](https://trygateai.com/study-path-gate-cs)** — topic order, weightage, and PYQ strategy.
 
+Other free community tools:
+
+- **[GateTrack](https://gatetrack.pages.dev/)** ([GitHub](https://github.com/UtsavMurudi/GateTrack), MIT) — free, no-login study planner with a pre-loaded 11-subject GATE CS/IT syllabus (82 chapters, 464 lectures, 90 DPPs, 63 planned tests), adaptive timetable, FSRS-6 spaced repetition, PYQ tracker, and Study Clock. Runs privately in the browser or locally on desktop.
+
 GATE DA shares Engineering Mathematics, Programming, and General Aptitude with CSE. Use those hubs above; the archive itself is GATE CSE papers.
 
 ---
